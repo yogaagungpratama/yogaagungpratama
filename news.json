@@ -1,141 +1,276 @@
 {
- "updated": "2026-12-16T07:53:05.914442+00:00",
+ "updated": "2026-12-16T18:39:38.243932+00:00",
  "source": "https://www.detik.com",
  "articles": [
   {
-   "title": "Sidang Kasus Pembunuhan Silva Bakal Digelar di PN Surabaya",
-   "url": "https://news.detik.com/berita/d-8800704/sidang-kasus-pembunuhan-silva-bakal-digelar-di-pn-surabaya",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/pengadilan-negeri-surabaya-1797403916054_169.jpeg?w=640&q=90",
-   "date": "2026-12-16T07:51:40+00:00",
+   "title": "Tembakan Artileri Israel Tewaskan 2 Pasukan Perdamaian PBB di Suriah",
+   "url": "https://news.detik.com/internasional/d-8801562/tembakan-artileri-israel-tewaskan-2-pasukan-perdamaian-pbb-di-suriah",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2023/12/11/as-veto-gencatan-senjata-israel-makin-beringas-serang-gaza-4_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T17:37:54+00:00",
    "category": "INDONESIA",
    "source": "detik.com",
-   "summary": "MA menunjuk PN Surabaya sebagai lokasi sidang sidang kasus pembunuhan Silva Nur Intania Putri (17)."
+   "summary": "Dua pasukan asal Nepal tewas akibat peluru militer Israel yang menghantam fasilitas PBB di Suriah. PBB dan Israel menyatakan penyesalan atas insiden ini."
   },
   {
-   "title": "KPK Panggil Pejabat BPSDM ATR/BPN Terkait Kasus Suap HGB",
-   "url": "https://news.detik.com/berita/d-8800703/kpk-panggil-pejabat-bpsdm-atr-bpn-terkait-kasus-suap-hgb",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2021/03/02/gedung-baru-kpk-2_169.jpeg?w=640&q=90",
-   "date": "2026-12-16T07:49:19+00:00",
+   "title": "Tembakan Artileri Israel Tewaskan 2 Pasukan Perdamaian PBB di Suriah",
+   "url": "https://news.detik.com/internasional/d-8801562/tembakan-artileri-israel-tewaskan-2-pasukan-perdamaian-pbb-di-suriah",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2023/12/11/as-veto-gencatan-senjata-israel-makin-beringas-serang-gaza-4_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T17:37:54+00:00",
+   "category": "WORLD",
+   "source": "detik.com",
+   "summary": "Dua pasukan asal Nepal tewas akibat peluru militer Israel yang menghantam fasilitas PBB di Suriah. PBB dan Israel menyatakan penyesalan atas insiden ini."
+  },
+  {
+   "title": "Panik Digerebek Ortu Pacar, Pria di Samarinda Bugil Ngumpet dalam Lemari",
+   "url": "https://news.detik.com/berita/d-8801553/panik-digerebek-ortu-pacar-pria-di-samarinda-bugil-ngumpet-dalam-lemari",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/pelaku-persetubuhan-anak-di-bawah-umur-di-samarinda-1797399956587_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T17:01:42+00:00",
    "category": "INDONESIA",
    "source": "detik.com",
-   "summary": "KPK memanggil Norman Subowo dan lima saksi lainnya terkait kasus suap di Kementerian ATR/BPN. Delapan tersangka telah ditetapkan dalam penyelidikan ini."
+   "summary": "Seorang pemuda ditemukan bersembunyi tanpa pakaian di lemari kamar kos pacarnya di Samarinda saat digerebek orang tua pacar."
+  },
+  {
+   "title": "Sido Muncul Latih 200 Pelaku Angkringan Jogja Racik Jamu",
+   "url": "https://news.detik.com/adv-nhl-detikcom/d-8800987/sido-muncul-latih-200-pelaku-angkringan-jogja-racik-jamu",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/adv-1797412706322.jpeg?w=640&q=90",
+   "date": "2026-12-16T17:00:00+00:00",
+   "category": "INDONESIA",
+   "source": "detik.com",
+   "summary": "PT Industri Jamu Dan Farmasi Sido Muncul Tbk (Sido Muncul) menggelar pelatihan meracik jamu kepada 200 pelaku usaha angkringan di Jogja."
+  },
+  {
+   "title": "Karyawan SPPG di Salatiga Ditusuk Rekannya di Mess, Pelaku Diburu",
+   "url": "https://news.detik.com/berita/d-8801552/karyawan-sppg-di-salatiga-ditusuk-rekannya-di-mess-pelaku-diburu",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/tkp-penusukan-sppg-salatiga-1797419542270_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T16:59:23+00:00",
+   "category": "INDONESIA",
+   "source": "detik.com",
+   "summary": "Seorang karyawan SPPG di Salatiga ditusuk rekan kerjanya di mess. Pelaku melarikan diri setelah teriakan minta tolong terdengar. Investigasi sedang berlangsung."
+  },
+  {
+   "title": "Polda Riau Kerahkan 3 Ribu Personel Amankan Natal dan Tahun Baru",
+   "url": "https://news.detik.com/melindungi-tuah-marwah/d-8801542/polda-riau-kerahkan-3-ribu-personel-amankan-natal-dan-tahun-baru",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/polda-riau-mengerahkan-3-ribu-personel-untuk-mengamankan-natal-dan-tahun-baru-2027-1797439117994_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T16:39:01+00:00",
+   "category": "INDONESIA",
+   "source": "detik.com",
+   "summary": "Polda Riau menggelar rapat koordinasi untuk 'Operasi Lilin Lancang Kuning 2026' demi keamanan Natal dan Tahun Baru. 3.230 personel dikerahkan untuk pengamanan."
+  },
+  {
+   "title": "Jet Tempur F-16 Rumania Tembak Jatuh 2 Balon Udara Misterius",
+   "url": "https://news.detik.com/internasional/d-8801540/jet-tempur-f-16-rumania-tembak-jatuh-2-balon-udara-misterius",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2024/08/05/potret-jet-tempur-f-16-yang-dikerahkan-ukraina-untuk-hadapi-rusia_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T16:32:17+00:00",
+   "category": "INDONESIA",
+   "source": "detik.com",
+   "summary": "Jet tempur Rumania menembak jatuh objek udara yang diduga balon cuaca. Kementerian Pertahanan mengerahkan F-16 untuk memantau wilayah udara."
+  },
+  {
+   "title": "Jet Tempur F-16 Rumania Tembak Jatuh 2 Balon Udara Misterius",
+   "url": "https://news.detik.com/internasional/d-8801540/jet-tempur-f-16-rumania-tembak-jatuh-2-balon-udara-misterius",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2024/08/05/potret-jet-tempur-f-16-yang-dikerahkan-ukraina-untuk-hadapi-rusia_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T16:32:17+00:00",
+   "category": "WORLD",
+   "source": "detik.com",
+   "summary": "Jet tempur Rumania menembak jatuh objek udara yang diduga balon cuaca. Kementerian Pertahanan mengerahkan F-16 untuk memantau wilayah udara."
+  },
+  {
+   "title": "Underpass Stasiun Depok Sempat Tergenang Usai Hujan Deras, KCI Minta Maaf",
+   "url": "https://news.detik.com/berita/d-8801529/underpass-stasiun-depok-sempat-tergenang-usai-hujan-deras-kci-minta-maaf",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/02/20/penumpang-krl-di-stasiun-depok-1771557623298_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T16:07:56+00:00",
+   "category": "INDONESIA",
+   "source": "detik.com",
+   "summary": "KAI Commuter minta maaf atas genangan di underpass Stasiun Depok setelah hujan deras. Akses pengguna terhambat, alternatif disediakan untuk keselamatan."
+  },
+  {
+   "title": "Heboh Karwayan Startup di Malang Pasang Spycam dalam Kamar Mandi Kantor",
+   "url": "https://news.detik.com/berita/d-8801525/heboh-karwayan-startup-di-malang-pasang-spycam-dalam-kamar-mandi-kantor",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/karyawan-startup-malang-1797414530883_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T16:00:54+00:00",
+   "category": "INDONESIA",
+   "source": "detik.com",
+   "summary": "Seorang karyawan startup di Malang, JG, ditangkap setelah memasang spycam di kamar mandi. Polisi sedang menyelidiki kasus ini lebih lanjut."
+  },
+  {
+   "title": "Kapolri Minta Anggota Hadir di Tengah Masyarakat: Goals Kita Problem Solver",
+   "url": "https://news.detik.com/berita/d-8801522/kapolri-minta-anggota-hadir-di-tengah-masyarakat-goals-kita-problem-solver",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/09/jenderal-suyudi-ari-seto-1796805618663_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T15:57:58+00:00",
+   "category": "INDONESIA",
+   "source": "detik.com",
+   "summary": "Kapolri Jenderal Suyudi Ario Seto minta anggota Polri untuk hadir di masyarakat sebagai problem solver, menekankan pentingnya keteladanan dan pelayanan tulus."
+  },
+  {
+   "title": "KPK Geledah Rumah-Kantor Dinas PUPR Pekalongan Terkait Kasus TPPU Fadia Arafiq",
+   "url": "https://news.detik.com/berita/d-8801519/kpk-geledah-rumah-kantor-dinas-pupr-pekalongan-terkait-kasus-tppu-fadia-arafiq",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2021/03/02/gedung-baru-kpk-7_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T15:54:07+00:00",
+   "category": "INDONESIA",
+   "source": "detik.com",
+   "summary": "KPK menggeledah kantor dan rumah Kepala Dinas di Klaten terkait TPPU Bupati Pekalongan Fadia Arafiq. Penyidik telusuri dugaan penyamaran harta korupsi."
+  },
+  {
+   "title": "Momen Trump Berbincang dengan Prabowo di Sela KTT G20: We Love You",
+   "url": "https://news.detik.com/berita/d-8801503/momen-trump-berbincang-dengan-prabowo-di-sela-ktt-g20-we-love-you",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/prabowo-dan-trump-1797435039608_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T15:31:19+00:00",
+   "category": "INDONESIA",
+   "source": "detik.com",
+   "summary": "Momen hangat antara Presiden Prabowo Subianto dan Donald Trump terjadi di KTT G20 2026. Keduanya berbincang akrab."
+  },
+  {
+   "title": "Polisi Ungkap Biang Kerok Macet Parah di Bundaran HI Malam Ini",
+   "url": "https://news.detik.com/berita/d-8801500/polisi-ungkap-biang-kerok-macet-parah-di-bundaran-hi-malam-ini",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/kemacetan-parah-melanda-jalan-sudirman-thamrin-jakarta-pusat-dokselvintanaka-1797428730913_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T15:28:49+00:00",
+   "category": "INDONESIA",
+   "source": "detik.com",
+   "summary": "Polda Metro Jaya mengungkap penyebab kemacetan parah di Bundaran HI, Jakarta, akibat pengelolaan parkir mal yang semrawut."
+  },
+  {
+   "title": "Yang Diatur di RUU Pidana Mati: Embargo hingga Jarak Eksekusi",
+   "url": "https://news.detik.com/berita/d-8801492/yang-diatur-di-ruu-pidana-mati-embargo-hingga-jarak-eksekusi",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2017/11/03/df4fc4c0-c4d8-466b-934a-bfbf390a10e8_169.jpg?w=640&q=90",
+   "date": "2026-12-16T15:16:55+00:00",
+   "category": "INDONESIA",
+   "source": "detik.com",
+   "summary": "Rancangan Undang-Undang Pelaksanaan Pidana Mati akan segera disahkan, mengatur penundaan eksekusi, pemberitahuan, dan prosedur pelaksanaan hukuman mati."
+  },
+  {
+   "title": "KPK Duga Bupati Fadia Arafiq Peras Developer Perumahan Ratusan Juta",
+   "url": "https://news.detik.com/berita/d-8801491/kpk-duga-bupati-fadia-arafiq-peras-developer-perumahan-ratusan-juta",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/05/sidang-vonis-bupati-pekalongan-nonaktif-fadia-arafiq-ditunda-1793853222323_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T15:16:41+00:00",
+   "category": "INDONESIA",
+   "source": "detik.com",
+   "summary": "KPK mengungkap Bupati Pekalongan nonaktif, Fadia Arafiq, diduga memeras developer dan kontraktor. Penyidikan terus berlanjut."
+  },
+  {
+   "title": "Periksa 4 Legislator Pekalongan, KPK Usut Aliran Uang ke Bupati Fadia Arafiq",
+   "url": "https://news.detik.com/berita/d-8801488/periksa-4-legislator-pekalongan-kpk-usut-aliran-uang-ke-bupati-fadia-arafiq",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2021/03/02/gedung-baru-kpk-3_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T15:06:42+00:00",
+   "category": "INDONESIA",
+   "source": "detik.com",
+   "summary": "KPK memeriksa empat anggota DPRD Pekalongan terkait aliran uang mencurigakan ke Bupati nonaktif Fadia Arafiq dalam kasus TPPU. Penyidikan terus berlanjut."
+  },
+  {
+   "title": "Erdogan Sebut Ada Pembicaraan dengan Indonesia dan Rusia Terkait Rudal S-400",
+   "url": "https://news.detik.com/internasional/d-8801487/erdogan-sebut-ada-pembicaraan-dengan-indonesia-dan-rusia-terkait-rudal-s-400",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/09/23/tayyip-erdogan-1790138168831_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T15:05:19+00:00",
+   "category": "WORLD",
+   "source": "detik.com",
+   "summary": "Presiden Erdogan mengungkapkan pembicaraan dengan Indonesia tentang sistem S-400. Turki berupaya memperbaiki hubungan dengan AS terkait jet tempur F-35."
+  },
+  {
+   "title": "Pengakuan Mengejutkan CEO Nvidia soal Perselingkuhan",
+   "url": "https://news.detik.com/internasional/d-8801400/pengakuan-mengejutkan-ceo-nvidia-soal-perselingkuhan",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/04/jensen-huang-1796343319552_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T13:21:44+00:00",
+   "category": "WORLD",
+   "source": "detik.com",
+   "summary": "CEO Nvidia Jensen Huang membuat pengakuan mengejutkan. Dia mengaku telah berselingkuh dengan banyak wanita asing."
+  },
+  {
+   "title": "Sosok Devid Udin, Otak Penyelundup Narkoba Pakai Pesawat AU Malaysia Ditangkap di RI",
+   "url": "https://news.detik.com/internasional/d-8801159/sosok-devid-udin-otak-penyelundup-narkoba-pakai-pesawat-au-malaysia-ditangkap-di-ri",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/polri-serahkan-buronan-narkoba-malaysia-devid-bin-udin-kepada-pdrm-rumondangdetikcom-1797408882482_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T10:58:32+00:00",
+   "category": "WORLD",
+   "source": "detik.com",
+   "summary": "Polri menyerahkan buron narkoba asal Malaysia, Devid bin Udin, kepada PDRM. Devid disebut sebagai otak penyelundupan narkoba menggunakan pesawat AU Malaysia."
+  },
+  {
+   "title": "5 Berita Terpopuler Internasional Hari Ini",
+   "url": "https://news.detik.com/internasional/d-8801141/5-berita-terpopuler-internasional-hari-ini",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/11/gadi-eisenkot-1796948186149_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T10:49:41+00:00",
+   "category": "WORLD",
+   "source": "detik.com",
+   "summary": "Sedikitnya 33 warga Gaza tewas akibat serangan Israel dalam 100 jam pertama pemerintahan Eisenkot. Trump untuk kesekian kalinya mengklaim kemenangan atas Iran."
+  },
+  {
+   "title": "Rentetan Rudal Balistik Korut Melesat ke Laut Kuning",
+   "url": "https://news.detik.com/internasional/d-8801098/rentetan-rudal-balistik-korut-melesat-ke-laut-kuning",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2024/03/19/korea-utara-tembakkan-rudal-balistik-saat-menlu-as-kunjungi-seoul-6_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T10:23:19+00:00",
+   "category": "WORLD",
+   "source": "detik.com",
+   "summary": "Korut terdeteksi menembakkan sejumlah rudal balistik jarak pendek ke arah Laut Kuning pada Rabu (16/12) sore."
+  },
+  {
+   "title": "Kontroversi Trump Gelar KTT G20 di Resor Mewah Milik Pribadi",
+   "url": "https://news.detik.com/internasional/d-8801093/kontroversi-trump-gelar-ktt-g20-di-resor-mewah-milik-pribadi",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/15/g20-summit-1797309131360_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T10:20:33+00:00",
+   "category": "WORLD",
+   "source": "detik.com",
+   "summary": "Trump menggelar KTT G20 di resor miliknya. Hal itu memicu pertanyaan etis karena mencampurkan kepentingan bisnis pribad dengan tugas-tugas kepresidenannya."
+  },
+  {
+   "title": "Trump Ungkap Persoalan Rudal S-400 Beres, Siap Kirim Jet Tempur F-35 ke Turki",
+   "url": "https://news.detik.com/internasional/d-8801054/trump-ungkap-persoalan-rudal-s-400-beres-siap-kirim-jet-tempur-f-35-ke-turki",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/presiden-as-donald-trump-1797412338437_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T09:59:43+00:00",
+   "category": "WORLD",
+   "source": "detik.com",
+   "summary": "Trump mengumumkan bahwa masalah S-400 Turki telah selesai. AS siap kirim jet tempur F-35 dan F-16 setelah sanksi dicabut."
+  },
+  {
+   "title": "Warga Bangkok Menyemut di Seremoni Kremasi Ibu Suri Sirikit",
+   "url": "https://news.detik.com/internasional/d-8801047/warga-bangkok-menyemut-di-seremoni-kremasi-ibu-suri-sirikit",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/prosesi-kremasi-kerajaan-untuk-mendiang-ibu-suri-sirikit-digelar-di-grand-palace-bangkok-pada-rabu-1612-waktu-setempat-1797414674955_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T09:53:25+00:00",
+   "category": "WORLD",
+   "source": "detik.com",
+   "summary": "Ribuan warga Thailand berkumpul di Bangkok, ibu kota negara tersebut, untuk menghadiri seremoni kremasi kerajaan bagi mendiang Ibu Suri Sirikit."
+  },
+  {
+   "title": "Lagi-lagi, Trump Klaim AS Menang Perang Lawan Iran",
+   "url": "https://news.detik.com/internasional/d-8800921/lagi-lagi-trump-klaim-as-menang-perang-lawan-iran",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/presiden-as-donald-trump-1797412338437_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T09:12:53+00:00",
+   "category": "WORLD",
+   "source": "detik.com",
+   "summary": "Trump untuk kesekian kalinya mengklaim kemenangan atas Iran dalam perang yang berkecamuk selama nyaris 10 bulan terakhir."
+  },
+  {
+   "title": "Iran Ngotot Jual Minyak Meski Ada Blokade Maritim AS",
+   "url": "https://news.detik.com/internasional/d-8800826/iran-ngotot-jual-minyak-meski-ada-blokade-maritim-as",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/04/20/kapal-kargo-iran-dilumpuhkan-kapal-perang-as-di-teluk-oman-1776666569668_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T08:36:40+00:00",
+   "category": "WORLD",
+   "source": "detik.com",
+   "summary": "Iran menegaskan terus melakukan penjualan minyak, meskipun terdapat blokade angkatan laut AS terhadap pelabuhan-pelabuhannya."
   },
   {
    "title": "33 Kematian Tercatat di Gaza dalam 100 Jam Pertama Pemerintahan Eisenkot",
    "url": "https://news.detik.com/internasional/d-8800700/33-kematian-tercatat-di-gaza-dalam-100-jam-pertama-pemerintahan-eisenkot",
    "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/pm-israel-gadi-eisenkot-1797407232831_169.jpeg?w=640&q=90",
    "date": "2026-12-16T07:47:59+00:00",
-   "category": "INDONESIA",
+   "category": "WORLD",
    "source": "detik.com",
    "summary": "Sedikitnya 33 warga Palestina tewas akibat serangan terbaru militer Israel terhadap Jalur Gaza dalam 100 jam pertama pemerintahan PM Gadi Eisenkot."
   },
   {
-   "title": "Menakar Dampak Kredit Murah bagi Perkembangan UMKM",
-   "url": "https://news.detik.com/berita/d-8800539/menakar-dampak-kredit-murah-bagi-perkembangan-umkm",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/detiksore-16-desember-2026-1797402850531_169.jpeg?w=640&q=90",
-   "date": "2026-12-16T07:47:09+00:00",
-   "category": "INDONESIA",
+   "title": "Zelensky Bakal Mundur Jika Rusia Akhiri Perang",
+   "url": "https://news.detik.com/internasional/d-8800582/zelensky-bakal-mundur-jika-rusia-akhiri-perang",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/presiden-ukraina-volodyrmyr-zelensky-dalam-wawancara-eksklusif-dengan-reuters-di-kyiv-1797404166103_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T06:56:41+00:00",
+   "category": "WORLD",
    "source": "detik.com",
-   "summary": "Sejauh mana kebijakan ini mampu menjawab persoalan permodalan masyarakat?"
+   "summary": "Zelensky mengatakan bahwa dirinya bersedia mundur dan tidak akan mencalonkan diri kembali dalam pemilu jika hal itu dapat mengakhiri perang melawan Rusia."
   },
   {
-   "title": "Menunggu Hujan Reda, Pengendara Motor Padati Kolong Jembatan",
-   "url": "https://news.detik.com/foto-news/d-8800676/menunggu-hujan-reda-pengendara-motor-padati-kolong-jembatan",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/menunggu-hujan-reda-pengendara-motor-padati-kolong-jembatan-1797406325580.jpeg?w=640&q=90",
-   "date": "2026-12-16T07:45:53+00:00",
-   "category": "INDONESIA",
+   "title": "AS Bakal Kirim Pasukan ke Teluk Guantanamo, Tekan Kuba?",
+   "url": "https://news.detik.com/internasional/d-8800521/as-bakal-kirim-pasukan-ke-teluk-guantanamo-tekan-kuba",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/05/08/markas-besar-pentagon-di-arlington-county-virginia-as-1778222149641_169.jpeg?w=640&q=90",
+   "date": "2026-12-16T06:16:03+00:00",
+   "category": "WORLD",
    "source": "detik.com",
-   "summary": "Sejumlah pengendara sepeda motor berteduh di kolong jembatan saat hujan deras mengguyur kawasan Mampang Prapatan, Jakarta Selatan."
-  },
-  {
-   "title": "KPK Panggil 3 Waka DPRD Klaten Terkait Kelebihan Honor di Kasus Audit BPK",
-   "url": "https://news.detik.com/berita/d-8800694/kpk-panggil-3-waka-dprd-klaten-terkait-kelebihan-honor-di-kasus-audit-bpk",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2021/03/02/gedung-baru-kpk-2_169.jpeg?w=640&q=90",
-   "date": "2026-12-16T07:45:44+00:00",
-   "category": "INDONESIA",
-   "source": "detik.com",
-   "summary": "Ketiga Waka DPRD Kabupaten Klaten ini dipanggil untuk diperiksa setelah penyidik memanggil Ketua DPRD Kabupaten Klaten, Edy Sasongko."
-  },
-  {
-   "title": "Polemik Kowani, Kubu Yenny Wahid Tunjukkan Surat Setneg hingga Menkum",
-   "url": "https://news.detik.com/berita/d-8800691/polemik-kowani-kubu-yenny-wahid-tunjukkan-surat-setneg-hingga-menkum",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2025/05/01/yenny-wahid-saat-ditemui-di-rumah-jabatan-gubernur-bali-kamis-152025-rizky-setyo-1746101972368_169.jpeg?w=640&q=90",
-   "date": "2026-12-16T07:43:53+00:00",
-   "category": "INDONESIA",
-   "source": "detik.com",
-   "summary": "Kubu Yenni menegaskan pihaknya memegang surat keputusan yang sah atas organisasi Kowani."
-  },
-  {
-   "title": "Siswa SMP di Lembang Rekam Aksinya Sendiri Saat Serang Teman Pakai Sajam",
-   "url": "https://news.detik.com/berita/d-8800675/siswa-smp-di-lembang-rekam-aksinya-sendiri-saat-serang-teman-pakai-sajam",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/suasana-smp-di-lembang-yang-jadi-lokasi-penyerangan-teman-sekolah-1797406090869_169.jpeg?w=640&q=90",
-   "date": "2026-12-16T07:34:53+00:00",
-   "category": "INDONESIA",
-   "source": "detik.com",
-   "summary": "Viral seorang siswa menyerang sejumlah siswa dengan senjata tajam di SMPIT Ibnu Khaldun di Kecamatan Lembang, Bandung Barat. Pekaku juga merekam aksinya."
-  },
-  {
-   "title": "Yenny Wahid Lapor Polisi Usai Digembok di Kantor Kowani",
-   "url": "https://news.detik.com/berita/d-8800673/yenny-wahid-lapor-polisi-usai-digembok-di-kantor-kowani",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/yenny-wahid-disebut-sempat-digembok-di-dalam-kantor-kowani-tadi-malam-1797387876306_169.jpeg?w=640&q=90",
-   "date": "2026-12-16T07:33:54+00:00",
-   "category": "INDONESIA",
-   "source": "detik.com",
-   "summary": "Yenny Wahid laporkan dugaan penyekapan setelah digembok di kantor Kowani. Polisi selidiki insiden ini terkait dualisme kepengurusan."
-  },
-  {
-   "title": "Wapres Pimpin Rapat Koordinasi Pemulihan Pascakonflik Papua",
-   "url": "https://news.detik.com/foto-news/d-8800629/wapres-pimpin-rapat-koordinasi-pemulihan-pascakonflik-papua",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/wapres-pimpin-rakor-pemulihan-pascakonflik-papua-1797403640357_169.jpeg?w=640&q=90",
-   "date": "2026-12-16T07:32:23+00:00",
-   "category": "INDONESIA",
-   "source": "detik.com",
-   "summary": "Wapres Andi Amran Sulaiman menargetkan pemulihan wilayah terdampak kerusuhan Wamena rampung enam bulan dengan anggaran Rp796 miliar."
-  },
-  {
-   "title": "4 RT di Kampung Melayu Jaktim Masih Banjir Siang Ini, Tinggi Air Capai 40 Cm",
-   "url": "https://news.detik.com/berita/d-8800661/4-rt-di-kampung-melayu-jaktim-masih-banjir-siang-ini-tinggi-air-capai-40-cm",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2025/08/13/ilustrasi-banjir-1755065386523_169.jpeg?w=640&q=90",
-   "date": "2026-12-16T07:24:08+00:00",
-   "category": "INDONESIA",
-   "source": "detik.com",
-   "summary": "Empat RT di Kampung Melayu, Jaktim masih terendam siang ini. BPBD DKI terus lakukan penanganan dan koordinasi untuk percepat pengeringan genangan."
-  },
-  {
-   "title": "ParagonCorp-Transjakarta Kembangkan Halte Inklusif ke Tiga RS Nasional",
-   "url": "https://news.detik.com/berita/d-8800660/paragoncorp-transjakarta-kembangkan-halte-inklusif-ke-tiga-rs-nasional",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/paragoncorp-transjakarta-kembangkan-halte-inklusif-ke-tiga-rs-nasional-1797405820997_169.jpeg?w=640&q=90",
-   "date": "2026-12-16T07:24:05+00:00",
-   "category": "INDONESIA",
-   "source": "detik.com",
-   "summary": "ParagonCorp dan Transjakarta kolaborasi kembangkan Halte Kota Bambu menjadi halte inklusif ramah disabilitas, mendukung akses ke fasilitas kesehatan."
-  },
-  {
-   "title": "Yasonna Dorong Evaluasi Demokrasi untuk Perkuat Kedaulatan Rakyat",
-   "url": "https://news.detik.com/berita/d-8800653/yasonna-dorong-evaluasi-demokrasi-untuk-perkuat-kedaulatan-rakyat",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/mpr-1797405080856_169.jpeg?w=640&q=90",
-   "date": "2026-12-16T07:21:18+00:00",
-   "category": "INDONESIA",
-   "source": "detik.com",
-   "summary": "Yasonna Laoly mengajak masyarakat berkontribusi dalam evaluasi sistem ketatanegaraan Indonesia pascareformasi untuk memperkuat demokrasi dan kedaulatan rakyat."
-  },
-  {
-   "title": "Polisi Tewas Lompat dari Lantai 4 Parkiran Mal Jaksel, Diduga Bunuh Diri",
-   "url": "https://news.detik.com/berita/d-8800642/polisi-tewas-lompat-dari-lantai-4-parkiran-mal-jaksel-diduga-bunuh-diri",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2015/09/10/0ae82d4d-8d1b-4c7b-aa67-d3052812d202_169.jpg?w=640&q=90",
-   "date": "2026-12-16T07:17:43+00:00",
-   "category": "INDONESIA",
-   "source": "detik.com",
-   "summary": "Seorang anggota polisi berinisial L (26) tewas setelah melompat dari lantai 4 ITC Fatmawati. Korban terekam kamera CCTV saat melompat di lokasi kejadian."
-  },
-  {
-   "title": "Pemerintah Terapkan WFA ASN pada 23 Desember 2026 dan 4 Januari 2027",
-   "url": "https://news.detik.com/berita/d-8800640/pemerintah-terapkan-wfa-asn-pada-23-desember-2026-dan-4-januari-2027",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/rapat-di-komisi-v-dpr-anggidetikcom-1797405340639_169.jpeg?w=640&q=90",
-   "date": "2026-12-16T07:15:54+00:00",
-   "category": "INDONESIA",
-   "source": "detik.com",
-   "summary": "Pemerintah memberlakukan kebijakan kerja dari mana saja atau work from anywhere (WFA) untuk aparatur sipil negara (ASN) jelang Natal dan tahun baru."
+   "summary": "Pentagon berencana mengirimkan ratusan tentara AS ke Teluk Guantanamo, yang menjadi lokasi pangkalan Angkatan Laut AS di wilayah Kuba. Apa tujuannya?"
   }
  ]
 }
