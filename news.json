@@ -1,112 +1,67 @@
 {
- "updated": "2026-12-29T02:46:13.315911+00:00",
+ "updated": "2026-12-29T10:27:14.072572+00:00",
  "source": "https://www.detik.com",
  "articles": [
   {
-   "title": "Tak Puas Hasil Servis Motornya, Pria di Aceh Bunuh Istri Pemilik Bengkel",
-   "url": "https://news.detik.com/berita/d-8817790/tak-puas-hasil-servis-motornya-pria-di-aceh-bunuh-istri-pemilik-bengkel",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2017/07/07/02ceb986-21b4-48c8-af78-08eaa293044f_169.jpg?w=640&q=90",
-   "date": "2026-12-29T02:08:58+00:00",
-   "category": "INDONESIA",
+   "title": "Negara-negara di Dunia yang Bereaksi Usai AS Serang Kuba",
+   "url": "https://news.detik.com/internasional/d-8818185/negara-negara-di-dunia-yang-bereaksi-usai-as-serang-kuba",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/29/cuba-crisisusa-1798518589868_169.jpeg?w=640&q=90",
+   "date": "2026-12-29T06:10:02+00:00",
+   "category": "WORLD",
    "source": "detik.com",
-   "summary": "Pria di Aceh Utara, RI (48) ditangkap polisi karena membunuh istri pemilik Bengkel Alam Raya di Kecamatan Lhoksukon."
+   "summary": "AS menyerang fasilitas militer Kuba, memicu kecaman global. Negara-negara seperti Brasil, China, hingga Rusia mengecam."
   },
   {
-   "title": "Turun Langsung Ungkap Kartel Narkoba Ledi, Kepemimpinan Kapolri Dipuji",
-   "url": "https://news.detik.com/berita/d-8817787/turun-langsung-ungkap-kartel-narkoba-ledi-kepemimpinan-kapolri-dipuji",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/kapolri-jenderal-suyudi-ario-seto-memantau-penggerebekan-sarang-narkoba-di-sumsel-dengan-helikopter-1798428777270_169.jpeg?w=640&q=90",
-   "date": "2026-12-29T02:07:10+00:00",
-   "category": "INDONESIA",
+   "title": "Kuba Putus Hubungan Diplomasi dengan AS Usai Serangan ke Havana",
+   "url": "https://news.detik.com/internasional/d-8818002/kuba-putus-hubungan-diplomasi-dengan-as-usai-serangan-ke-havana",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/29/cuba-crisisusa-protests-1798518589933_169.jpeg?w=640&q=90",
+   "date": "2026-12-29T04:30:25+00:00",
+   "category": "WORLD",
    "source": "detik.com",
-   "summary": "Relawan Demokrasi Indonesia mengapresiasi Kapolri Jenderal Suyudi Ario Seto atas keberaniannya membongkar kartel narkoba di Sumatera Selatan."
+   "summary": "Pemerintah Kuba memutus hubungan diplomatik dengan AS setelah serangan ke Havana. Menteri Luar Negeri Kuba menegaskan hak berdaulat untuk membela diri."
+  },
+  {
+   "title": "Trump Ancam Serangan Besar Usai Gempur Kuba: Kami Belum Selesai",
+   "url": "https://news.detik.com/internasional/d-8817935/trump-ancam-serangan-besar-usai-gempur-kuba-kami-belum-selesai",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/16/presiden-as-donald-trump-1797412338437_169.jpeg?w=640&q=90",
+   "date": "2026-12-29T03:55:47+00:00",
+   "category": "WORLD",
+   "source": "detik.com",
+   "summary": "Presiden Trump menyatakan AS belum selesai dengan Kuba setelah serangan di Havana."
+  },
+  {
+   "title": "Sabah Tolak Klaim Filipina atas Wilayahnya: Kami Tetap Malaysia",
+   "url": "https://news.detik.com/internasional/d-8817868/sabah-tolak-klaim-filipina-atas-wilayahnya-kami-tetap-malaysia",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/02/27/masjid-sabah-di-sembulan-kinabalu-sabah-malaysia-1772194975938_169.jpeg?w=640&q=90",
+   "date": "2026-12-29T03:25:31+00:00",
+   "category": "WORLD",
+   "source": "detik.com",
+   "summary": "Ketua Menteri Sabah, Hajiji Noor, menolak klaim Filipina atas wilayahnya. Dia menegaskan Sabah adalah bagian dari Malaysia dan harus dihormati."
   },
   {
    "title": "Presiden Brasil Desak Dewan Keamanan PBB Bertindak Usai AS Serang Kuba",
    "url": "https://news.detik.com/internasional/d-8817772/presiden-brasil-desak-dewan-keamanan-pbb-bertindak-usai-as-serang-kuba",
    "image": "https://akcdn.detik.net.id/community/media/visual/2026/05/30/brazil-politics-crime-program-1780078331278_169.jpeg?w=640&q=90",
    "date": "2026-12-29T01:44:28+00:00",
-   "category": "INDONESIA",
+   "category": "WORLD",
    "source": "detik.com",
    "summary": "Presiden Brasil Lula da Silva mengutuk serangan militer AS terhadap Kuba, menyerukan pertemuan darurat PBB untuk membela multilateralisme dan perdamaian."
-  },
-  {
-   "title": "Polda Metro Bikin Dapur Lapangan Bantu Warga Terdampak Kebakaran di Jakpus",
-   "url": "https://news.detik.com/berita/d-8817765/polda-metro-bikin-dapur-lapangan-bantu-warga-terdampak-kebakaran-di-jakpus",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/29/polda-metro-jaya-ikut-membantu-warga-terdampak-kebakaran-lapak-di-karet-tengsin-tanah-abang-jakarta-pusat-jakpus-dok-istimewa-1798507948799_169.jpeg?w=640&q=90",
-   "date": "2026-12-29T01:33:23+00:00",
-   "category": "INDONESIA",
-   "source": "detik.com",
-   "summary": "Polda Metro Jaya ikut membantu warga terdampak kebakaran lapak di Karet Tengsin, Tanah Abang, Jakarta Pusat (Jakpus)."
-  },
-  {
-   "title": "Dulu Istri Bandar Narkoba Joget Flexing Kalung Emas, Kini Berbaju Tahanan",
-   "url": "https://news.detik.com/berita/d-8817759/dulu-istri-bandar-narkoba-joget-flexing-kalung-emas-kini-berbaju-tahanan",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/sosok-santi-istri-bos-narkoba-ledi-kerap-flexing-kemewahan-di-media-sosial-1798441750200_169.png?w=640&q=90",
-   "date": "2026-12-29T01:25:51+00:00",
-   "category": "INDONESIA",
-   "source": "detik.com",
-   "summary": "Santi, istri bos narkoba, ditangkap setelah flexing kemewahan dari hasil penjualan narkoba. Polisi menyita barang-barang mewahnya, termasuk mobil dan perhiasan."
-  },
-  {
-   "title": "Mahasiswa UNS Bercanda Mesum soal Anak, Kini Diproses Majelis Kode Etik",
-   "url": "https://news.detik.com/berita/d-8817753/mahasiswa-uns-bercanda-mesum-soal-anak-kini-diproses-majelis-kode-etik",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2019/02/21/ad627bec-8002-4653-88e4-6cb904848f59_169.jpeg?w=640&q=90",
-   "date": "2026-12-29T01:18:29+00:00",
-   "category": "INDONESIA",
-   "source": "detik.com",
-   "summary": "Mahasiswa Universitas Sebelas Maret (UNS) Solo yang viral karena bercanda soal kekerasan seks terhadap anak akan ditindak Majelis Kode Etik Mahasiswa (MKEM)."
   },
   {
    "title": "AS Serang Kuba, Meksiko-Kanada-Brasil Siap Jadi Penengah",
    "url": "https://news.detik.com/internasional/d-8817751/as-serang-kuba-meksiko-kanada-brasil-siap-jadi-penengah",
    "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/foto-target-di-kuba-yang-diunggah-trump-dok-akun-truth-social-donald-trump-1798445912083_169.jpeg?w=640&q=90",
    "date": "2026-12-29T01:15:21+00:00",
-   "category": "INDONESIA",
+   "category": "WORLD",
    "source": "detik.com",
    "summary": "Pemerintah Meksiko, Kanada, dan Brasil mengecam serangan AS di Kuba, menyerukan penghormatan kedaulatan dan menawarkan bantuan kemanusiaan."
-  },
-  {
-   "title": "Antisipasi Serangan Siber Sasar RI, Komisi I DPR Siapkan RUU KKS",
-   "url": "https://news.detik.com/berita/d-8817750/antisipasi-serangan-siber-sasar-ri-komisi-i-dpr-siapkan-ruu-kks",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2018/10/23/02aaeee4-47d0-4972-a527-2f948f554fc6_169.jpeg?w=640&q=90",
-   "date": "2026-12-29T01:14:16+00:00",
-   "category": "INDONESIA",
-   "source": "detik.com",
-   "summary": "Komisi I DPR RI soroti serangan siber yang terjadi di Singapura. DPR mendorong peningkatan keamanan perbankan dan siapkan RUU Keamanan Siber."
-  },
-  {
-   "title": "Tak Perlu Memutar Jauh, Jembatan Merpati Ciputat Kembali Bisa Dilewati",
-   "url": "https://news.detik.com/foto-news/d-8816748/tak-perlu-memutar-jauh-jembatan-merpati-ciputat-kembali-bisa-dilewati",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/tak-perlu-memutar-jauh-jembatan-merpati-ciputat-kembali-bisa-dilewati-1798442320786_169.jpeg?w=640&q=90",
-   "date": "2026-12-29T01:00:36+00:00",
-   "category": "INDONESIA",
-   "source": "detik.com",
-   "summary": "Jembatan Jalan Merpati, Ciputat, Tangerang Selatan, kembali dibuka usai pengerjaan rampung. Akses pengendara kini normal."
-  },
-  {
-   "title": "Filipina-Malaysia Panas Lagi Gegara Sabah",
-   "url": "https://news.detik.com/berita/d-8817575/filipina-malaysia-panas-lagi-gegara-sabah",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/detik-pagi-filipina-malaysia-panas-lagi-gegara-sabah-1798470485925_169.jpeg?w=640&q=90",
-   "date": "2026-12-29T00:56:03+00:00",
-   "category": "INDONESIA",
-   "source": "detik.com",
-   "summary": "Filipina mengklaim sebagian wilayah Sabah usai vonis 15 tahun penjara terhadap tujuh warga negaranya, termasuk dua polisi, oleh pengadilan Malaysia."
-  },
-  {
-   "title": "5 Fakta 197 ARMY Jadi Korban Penipuan Tiket Konser BTS di Jakarta",
-   "url": "https://news.detik.com/berita/d-8817728/5-fakta-197-army-jadi-korban-penipuan-tiket-konser-bts-di-jakarta",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/empat-pelaku-kasus-penipuan-tiket-konser-bts-world-tour-arirang-in-jakarta-dok-istimewa-1798432206015_169.jpeg?w=640&q=90",
-   "date": "2026-12-29T00:52:54+00:00",
-   "category": "INDONESIA",
-   "source": "detik.com",
-   "summary": "Polda Metro Jaya menahan empat pelaku penipuan tiket konser BTS di Jakarta, dengan 197 korban dan kerugian mencapai Rp 1,5 miliar. Penyidikan masih berlanjut."
   },
   {
    "title": "Zohran Mamdani Kutuk Keras AS Serang Kuba: Rakyat Tak Ingin Perang Lagi!",
    "url": "https://news.detik.com/internasional/d-8817727/zohran-mamdani-kutuk-keras-as-serang-kuba-rakyat-tak-ingin-perang-lagi",
    "image": "https://akcdn.detik.net.id/community/media/visual/2026/07/22/wali-kota-new-york-zohran-mamdani-1784706123322_169.jpeg?w=640&q=90",
    "date": "2026-12-29T00:51:24+00:00",
-   "category": "INDONESIA",
+   "category": "WORLD",
    "source": "detik.com",
    "summary": "Wali Kota New York Zohran Mamdani mengutuk keras serangan Amerika Serikat (AS) ke Kuba."
   },
@@ -115,27 +70,72 @@
    "url": "https://news.detik.com/internasional/d-8817722/presiden-kuba-pidato-di-dekat-kedubes-as-kami-tak-akan-menyerah",
    "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/29/cuba-crisisusa-protest-1798504860470_169.jpeg?w=640&q=90",
    "date": "2026-12-29T00:43:42+00:00",
-   "category": "INDONESIA",
+   "category": "WORLD",
    "source": "detik.com",
    "summary": "Presiden Kuba, Miguel Diaz-Canel, berpidato di unjuk rasa dekat Kedubes AS, menegaskan serangan AS tidak akan memecah belah Kuba dan menolak dialog dengan AS."
   },
   {
-   "title": "ICW Minta KPK Transparan soal LHKPN Kepala Daerah yang Terindikasi Korupsi",
-   "url": "https://news.detik.com/berita/d-8817721/icw-minta-kpk-transparan-soal-lhkpn-kepala-daerah-yang-terindikasi-korupsi",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2026/08/29/gedung-merah-putih-kpk-b-beliadetikcom-1787983627103_169.jpeg?w=640&q=90",
-   "date": "2026-12-29T00:40:02+00:00",
-   "category": "INDONESIA",
+   "title": "6 Fakta AS Pakai Jet Siluman untuk Serang Kuba",
+   "url": "https://news.detik.com/internasional/d-8817699/6-fakta-as-pakai-jet-siluman-untuk-serang-kuba",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/foto-target-di-kuba-yang-diunggah-trump-dok-akun-truth-social-donald-trump-1798445912003_169.jpeg?w=640&q=90",
+   "date": "2026-12-28T23:53:29+00:00",
+   "category": "WORLD",
    "source": "detik.com",
-   "summary": "ICW soroti LHKPN tak wajar daro kepala daerah yang diungkap oleh KPK. Ia meminta penyelidikan dilakukan secara transparan."
+   "summary": "Amerika Serikat (AS) menyerang Kuba. Serangan itu langsung menuai kecaman."
   },
   {
-   "title": "Terbongkar Jaringan Kartel Ledi: Libatkan Istri, Keluarga hingga Tetangga",
-   "url": "https://news.detik.com/berita/d-8817717/terbongkar-jaringan-kartel-ledi-libatkan-istri-keluarga-hingga-tetangga",
-   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/ledi-bandar-narkoba-di-sumsel-1798356817654_169.jpeg?w=640&q=90",
-   "date": "2026-12-29T00:32:42+00:00",
-   "category": "INDONESIA",
+   "title": "⁠Panas Filipina vs Malaysia soal Klaim Wilayah Sabah",
+   "url": "https://news.detik.com/internasional/d-8817683/panas-filipina-vs-malaysia-soal-klaim-wilayah-sabah",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/02/27/masjid-sabah-di-sembulan-kinabalu-sabah-malaysia-1772194975938_169.jpeg?w=640&q=90",
+   "date": "2026-12-28T22:53:17+00:00",
+   "category": "WORLD",
    "source": "detik.com",
-   "summary": "Mabes Polri hingga BNN membongkar jaringan narkoba di Air Itam, Sumatera Selatan (Sumsel) yang juga dikenal sebagai jaringan kartel Ledi."
+   "summary": "Filipina mengulangi klaim atas Sabah, Malaysia tegas menolak. Kemenlu Filipina menegaskan hak historisnya, sementara Malaysia menyebut klaim tak berdasar."
+  },
+  {
+   "title": "Presiden Diaz-Canel Sebut Trump Kejam: AS Ingin Musnahkan Rakyat Kuba!",
+   "url": "https://news.detik.com/internasional/d-8817675/presiden-diaz-canel-sebut-trump-kejam-as-ingin-musnahkan-rakyat-kuba",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/03/18/miguel-diaz-canel-dan-donald-trump-1773812118145_169.jpeg?w=640&q=90",
+   "date": "2026-12-28T21:10:01+00:00",
+   "category": "WORLD",
+   "source": "detik.com",
+   "summary": "Presiden Kuba Miguel Díaz-Canel menyebut Trump kejam dan menuduh AS berusaha memusnahkan rakyat Kuba. Dia mendukung dialog dengan syarat kedaulatan dihormati."
+  },
+  {
+   "title": "Trump Sebut Serangan ke Kuba Keberhasilan, Tak Khawatir Hukum Internasional",
+   "url": "https://news.detik.com/internasional/d-8817668/trump-sebut-serangan-ke-kuba-keberhasilan-tak-khawatir-hukum-internasional",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/usa-trump-1797998951634_169.jpeg?w=640&q=90",
+   "date": "2026-12-28T18:54:25+00:00",
+   "category": "WORLD",
+   "source": "detik.com",
+   "summary": "Presiden AS Donald Trump menyatakan serangan ke Kuba sebagai keberhasilan total, menargetkan program persenjataan dan menepis kekhawatiran hukum internasional."
+  },
+  {
+   "title": "Warga Kuba Ngaku Hampir Kena Rudal F-35 Saat AS Serang Pelabuhan Havana",
+   "url": "https://news.detik.com/internasional/d-8817551/warga-kuba-ngaku-hampir-kena-rudal-f-35-saat-as-serang-pelabuhan-havana",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/28/foto-target-di-kuba-yang-diunggah-trump-dok-akun-truth-social-donald-trump-1798445912083_169.jpeg?w=640&q=90",
+   "date": "2026-12-28T14:25:41+00:00",
+   "category": "WORLD",
+   "source": "detik.com",
+   "summary": "Warga Kuba terbangun oleh serangan rudal AS yang menghantam fasilitas militer di Havana. Situasi mencekam dan minim informasi membuat warga cemas."
+  },
+  {
+   "title": "Presiden Meksiko Kecam Serangan AS ke Kuba, Desak PBB Bertindak",
+   "url": "https://news.detik.com/internasional/d-8817458/presiden-meksiko-kecam-serangan-as-ke-kuba-desak-pbb-bertindak",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2025/11/19/presiden-meksiko-claudia-sheinbaum-1763546208344_169.jpeg?w=640&q=90",
+   "date": "2026-12-28T12:45:04+00:00",
+   "category": "WORLD",
+   "source": "detik.com",
+   "summary": "Presiden Meksiko Claudia Sheinbaum mengecam serangan AS ke Kuba, mendesak PBB untuk menghentikan tindakan yang mengancam perdamaian."
+  },
+  {
+   "title": "Presiden Kuba Kecam Serangan AS: Pasukan Revolusioner Siap Tempur!",
+   "url": "https://news.detik.com/internasional/d-8817359/presiden-kuba-kecam-serangan-as-pasukan-revolusioner-siap-tempur",
+   "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/20/cuba-castroanniversary-1797765658359_169.jpeg?w=640&q=90",
+   "date": "2026-12-28T11:42:39+00:00",
+   "category": "WORLD",
+   "source": "detik.com",
+   "summary": "Presiden Kuba mengecam serangan AS terhadap Havana. Dia menyebut serangan itu sebagai serangan terbatas namun sama sekali tidak dapat dibenarkan."
   }
  ]
 }
